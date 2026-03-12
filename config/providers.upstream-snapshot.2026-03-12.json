@@ -1,0 +1,162 @@
+{
+  "zai": {
+    "baseUrl": "https://open.bigmodel.cn/api/coding/paas/v4",
+    "apiKey": "__OPENCLAW_REDACTED__",
+    "auth": "api-key",
+    "api": "openai-completions",
+    "models": [
+      {
+        "id": "glm-5",
+        "name": "GLM 5 Bigmodel",
+        "reasoning": false,
+        "input": [
+          "text"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 204800,
+        "maxTokens": 131072,
+        "api": "openai-completions"
+      },
+      {
+        "id": "glm-4v",
+        "name": "GLM-4V",
+        "reasoning": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 128000,
+        "maxTokens": 8192,
+        "api": "openai-completions"
+      }
+    ]
+  },
+  "moonshot": {
+    "baseUrl": "https://api.moonshot.cn/v1",
+    "apiKey": "__OPENCLAW_REDACTED__",
+    "auth": "api-key",
+    "api": "openai-completions",
+    "models": [
+      {
+        "id": "kimi-k2.5",
+        "name": "Kimi K2.5",
+        "reasoning": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 256000,
+        "maxTokens": 8192,
+        "api": "openai-completions"
+      }
+    ]
+  },
+  "bailian": {
+    "baseUrl": "https://coding.dashscope.aliyuncs.com/v1",
+    "apiKey": "__OPENCLAW_REDACTED__",
+    "api": "openai-completions",
+    "models": [
+      {
+        "id": "qwen3.5-plus",
+        "name": "qwen3.5-plus",
+        "reasoning": false,
+        "contextWindow": 1000000,
+        "maxTokens": 65536,
+        "input": [
+          "text"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "api": "openai-completions"
+      },
+      {
+        "id": "kimi-k2.5",
+        "name": "kimi-k2.5",
+        "reasoning": false,
+        "contextWindow": 262144,
+        "maxTokens": 32768,
+        "input": [
+          "text"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "api": "openai-completions"
+      }
+    ]
+  },
+  "tokenmax": {
+    "baseUrl": "https://tokenmax.vip/v1",
+    "auth": "api-key",
+    "api": "anthropic-messages",
+    "authHeader": true,
+    "models": [
+      {
+        "id": "claude-opus-4-6",
+        "name": "claude-opus-4-6",
+        "reasoning": false,
+        "contextWindow": 1000000,
+        "maxTokens": 65536,
+        "input": [
+          "text"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "api": "anthropic-messages"
+      }
+    ]
+  },
+  "custom-openrouter-ai": {
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "apiKey": "__OPENCLAW_REDACTED__",
+    "api": "openai-completions",
+    "models": [
+      {
+        "id": "google/gemini-3.1-pro-preview",
+        "name": "google/gemini-3.1-pro-preview (Custom Provider)",
+        "reasoning": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0
+        },
+        "contextWindow": 1280000,
+        "maxTokens": 64000,
+        "api": "openai-completions"
+      }
+    ]
+  }
+}

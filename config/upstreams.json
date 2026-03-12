@@ -1,0 +1,27 @@
+{
+  "zai": {
+    "provider": "zai",
+    "mode": "openai-completions",
+    "upstreamBaseUrl": "http://127.0.0.1:43183"
+  },
+  "moonshot": {
+    "provider": "moonshot",
+    "mode": "openai-completions",
+    "upstreamBaseUrl": "https://api.moonshot.cn/v1"
+  },
+  "bailian": {
+    "provider": "bailian",
+    "mode": "openai-completions",
+    "upstreamBaseUrl": "https://coding.dashscope.aliyuncs.com/v1"
+  },
+  "custom-openrouter-ai": {
+    "provider": "custom-openrouter-ai",
+    "mode": "openai-completions",
+    "upstreamBaseUrl": "https://openrouter.ai/api/v1"
+  },
+  "tokenmax": {
+    "provider": "tokenmax",
+    "mode": "anthropic-messages",
+    "upstreamBaseUrl": "https://tokenmax.vip/v1"
+  }
+}

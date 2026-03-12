@@ -1,0 +1,30 @@
+{
+  "enabled": false,
+  "proxy": {
+    "host": "127.0.0.1",
+    "port": 4318,
+    "baseUrl": "http://127.0.0.1:4318"
+  },
+  "backupProviders": {
+    "zai": {
+      "baseUrl": "https://open.bigmodel.cn/api/coding/paas/v4"
+    },
+    "moonshot": {
+      "baseUrl": "https://api.moonshot.cn/v1"
+    },
+    "bailian": {
+      "baseUrl": "https://coding.dashscope.aliyuncs.com/v1"
+    },
+    "custom-openrouter-ai": {
+      "baseUrl": "https://openrouter.ai/api/v1"
+    },
+    "tokenmax": {
+      "baseUrl": "https://tokenmax.vip/v1"
+    }
+  },
+  "notes": {
+    "purpose": "Example runtime state/backup file used by enable/disable scripts.",
+    "runtimeFile": "scripts/llm_proxy/config/runtime-state.json",
+    "restorationBehavior": "disable restores each provider baseUrl from backupProviders."
+  }
+}

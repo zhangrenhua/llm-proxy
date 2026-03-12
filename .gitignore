@@ -1,0 +1,13 @@
+# Logs (generated at runtime)
+logs/*.jsonl
+
+# Runtime state
+config/state.json
+config/providers.backup.json
+config/openclaw.config.*.backup.json
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
